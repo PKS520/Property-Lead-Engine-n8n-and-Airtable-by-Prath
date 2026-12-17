@@ -1,0 +1,53 @@
+{
+  "Contacts": {
+    "Contact key": "singleLineText",
+    "Name": "singleLineText",
+    "Email": "email",
+    "Phone": "phoneNumber",
+    "Marketing consent": "checkbox",
+    "Consent source": "singleLineText",
+    "Consent updated at": "dateTime",
+    "Possible duplicate": "checkbox"
+  },
+  "Sales team": {
+    "Name": "singleLineText",
+    "Email": "email",
+    "Active": "checkbox",
+    "Works weekends": "checkbox",
+    "Last assigned at": "dateTime"
+  },
+  "Enquiries": {
+    "Enquiry key": "singleLineText",
+    "Contact": "link:Contacts",
+    "Contact key": "singleLineText",
+    "Name": "singleLineText",
+    "Source": "singleSelect",
+    "Sources seen": "singleLineText",
+    "Development": "singleLineText",
+    "Message": "multilineText",
+    "Latest message": "multilineText",
+    "Message hashes": "multilineText",
+    "Status": "singleSelect",
+    "Owner": "link:Sales team",
+    "Owner name": "singleLineText",
+    "Received at": "dateTime",
+    "Last touch at": "dateTime",
+    "Reply due at": "dateTime",
+    "First reply at": "dateTime",
+    "Minutes to first reply": "number",
+    "Had viewing": "checkbox",
+    "Overdue alert sent": "checkbox",
+    "AI summary": "multilineText",
+    "Draft reply": "multilineText",
+    "AI status": "singleLineText",
+    "Touches": "number",
+    "Reply token": "singleLineText"
+  },
+  "Activities": {
+    "Activity": "singleLineText",
+    "Enquiry": "link:Enquiries",
+    "Type": "singleSelect",
+    "Detail": "multilineText",
+    "At": "dateTime"
+  }
+}
